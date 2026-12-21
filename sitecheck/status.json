@@ -1,131 +1,131 @@
 {
-  "updated": "2026-12-21 09:04 KST",
+  "updated": "2026-12-21 14:59 KST",
   "sites": [
     {
       "name": "메인홈",
       "url": "http://www.hansung.ac.kr",
-      "status": 0,
-      "ms": 10001
+      "status": 200,
+      "ms": 673
     },
     {
       "name": "종합정보시스템",
       "url": "https://info.hansung.ac.kr",
-      "status": 0,
-      "ms": 10002
+      "status": 200,
+      "ms": 923
     },
     {
       "name": "그룹웨어",
       "url": "https://intra.hansung.ac.kr",
-      "status": 0,
-      "ms": 10002
+      "status": 200,
+      "ms": 1112
     },
     {
       "name": "학술정보관",
       "url": "http://hsel.hansung.ac.kr",
-      "status": 0,
-      "ms": 10001
+      "status": 200,
+      "ms": 1696
     },
     {
       "name": "한성웹메일",
       "url": "https://mail.hansung.ac.kr",
-      "status": 0,
-      "ms": 10002
+      "status": 200,
+      "ms": 2724
     },
     {
       "name": "학습관리시스템LMS",
       "url": "http://learn.hansung.ac.kr",
-      "status": 0,
-      "ms": 10001
+      "status": 503,
+      "ms": 3133
     },
     {
       "name": "입학",
       "url": "http://enter.hansung.ac.kr",
       "status": 200,
-      "ms": 832
+      "ms": 3789
     },
     {
       "name": "웹하드",
       "url": "https://idisk.hansung.ac.kr",
       "status": 0,
-      "ms": 10002
+      "ms": 10001
     },
     {
       "name": "규정관리시스템",
       "url": "http://rule.hansung.ac.kr",
-      "status": 0,
-      "ms": 10002
+      "status": 200,
+      "ms": 3279
     },
     {
       "name": "스마트자기관리(포털)",
       "url": "http://hsportal.hansung.ac.kr",
-      "status": 0,
-      "ms": 10001
+      "status": 200,
+      "ms": 1592
     },
     {
       "name": "사고와표현",
       "url": "http://writingcenter.hansung.ac.kr",
-      "status": 0,
-      "ms": 10001
+      "status": 200,
+      "ms": 3114
     },
     {
       "name": "학술정보관 e-Book",
       "url": "https://ebook.hansung.ac.kr",
-      "status": 0,
-      "ms": 10001
+      "status": 200,
+      "ms": 6124
     },
     {
       "name": "학술정보관 상상독서",
       "url": "https://book.hansung.ac.kr",
       "status": 0,
-      "ms": 127
+      "ms": 2260
     },
     {
       "name": "학술oak(dspace)",
       "url": "http://dspace.hansung.ac.kr/",
-      "status": 0,
-      "ms": 10002
+      "status": 200,
+      "ms": 6323
     },
     {
       "name": "연구업적(KRI)",
       "url": "https://research.hansung.ac.kr",
-      "status": 0,
-      "ms": 10002
+      "status": 200,
+      "ms": 2906
     },
     {
       "name": "산단연구지원시스템",
       "url": "https://rndb.hansung.ac.kr",
-      "status": 0,
-      "ms": 10001
+      "status": 200,
+      "ms": 836
     },
     {
       "name": "기숙사",
       "url": "http://dorm.hansung.ac.kr",
-      "status": 0,
-      "ms": 10002
+      "status": 200,
+      "ms": 2878
     },
     {
       "name": "채용",
       "url": "http://recruit.hansung.ac.kr",
-      "status": 0,
-      "ms": 10002
+      "status": 200,
+      "ms": 6172
     },
     {
       "name": "캡스톤",
       "url": "http://capstone.hansung.ac.kr",
-      "status": 0,
-      "ms": 10002
+      "status": 200,
+      "ms": 1205
     },
     {
       "name": "현장실습",
       "url": "http://coop.hansung.ac.kr",
-      "status": 0,
-      "ms": 10002
+      "status": 200,
+      "ms": 3521
     },
     {
       "name": "한성콘텐츠디자인칼리지",
       "url": "https://edulms.hansung.ac.kr",
-      "status": 0,
-      "ms": 10002
+      "status": 200,
+      "ms": 780
     },
     {
       "name": "한국어과정학사관리",
@@ -136,8 +136,8 @@
     {
       "name": "연말정산",
       "url": "http://tax.hansung.ac.kr/",
-      "status": 0,
-      "ms": 10002
+      "status": 200,
+      "ms": 567
     }
   ]
 }
